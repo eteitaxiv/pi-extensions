@@ -1,0 +1,16 @@
+{
+  "name": "muratcan-pi-extensions",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "test": "npm run test --workspaces --if-present",
+    "check": "node scripts/check-package.mjs packages/*",
+    "smoke:adaptive-reasoning": "bash scripts/smoke-install.sh packages/pi-adaptive-reasoning '/adaptive-reasoning status'"
+  },
+  "engines": {
+    "node": ">=22.6.0"
+  }
+}
