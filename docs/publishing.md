@@ -45,16 +45,17 @@ Tests must run without personal files or credentials. Live API tests should be s
 From the repository root:
 
 ```bash
+npm ci
 npm test
+npm run typecheck
 npm run check
-npm run smoke:adaptive-reasoning
-cd packages/pi-adaptive-reasoning
-npm pack --dry-run
+npm run pack:check
+npm run smoke
 ```
 
 The smoke script uses `pi --agent-dir <temporary-directory>` for both installation and execution. This tests Pi's real package discovery without reading or changing the normal agent settings. Repeat the smoke test after every dependency or manifest change. Inspect the tarball file list, not only the working tree.
 
-Before the first release, choose an available npm name or scope and add the real `repository`, `homepage`, `bugs`, and `author` fields. Keep the package name, README install command, tags, and npm releases consistent. Scoped packages install normally, for example `pi install npm:@scope/pi-example@1.0.0`.
+This repository uses the uniform `pi-ete-` package prefix because several unprefixed names were already owned on npm. Apply it to every package rather than mixing prefixed and unprefixed releases. Before the first release, check the final npm name and add the real `repository`, `homepage`, `bugs`, and `author` fields. Keep the package name, README install command, tags, and npm releases consistent. Scoped packages install normally, for example `pi install npm:@scope/pi-example@1.0.0`.
 
 ## Release
 

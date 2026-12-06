@@ -66,6 +66,11 @@ for (const argument of packages) {
   for (const file of ["README.md", "LICENSE", "CHANGELOG.md"]) {
     if (!existsSync(join(packageDir, file))) fail(packageDir, `missing ${file}`);
   }
+  for (const directory of ["src", "skills", "examples", "resources"]) {
+    if (existsSync(join(packageDir, directory)) && !manifest.files?.includes(`${directory}/`)) {
+      fail(packageDir, `${directory}/ exists but is omitted from the npm files allowlist`);
+    }
+  }
   for (const hostModule of HOST_MODULES) {
     if (manifest.dependencies?.[hostModule]) {
       fail(packageDir, `${hostModule} is host-provided and must be a peer dependency, not a runtime dependency`);

@@ -1,0 +1,48 @@
+{
+  "name": "pi-ete-specialists",
+  "version": "1.0.0",
+  "description": "File-driven targeted subagents for Pi: one compact tool per specialist agent defined in the agents directory, each run by a headless Pi child with its own system prompt and tool allowlist, plus /specialist browse, run, install-example, and delete commands.",
+  "keywords": [
+    "pi-package",
+    "pi-extension",
+    "subagents",
+    "specialists"
+  ],
+  "license": "MIT",
+  "author": "Muratcan Şimşek",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/eteitaxiv/pi-extensions.git",
+    "directory": "packages/pi-ete-specialists"
+  },
+  "homepage": "https://github.com/eteitaxiv/pi-extensions#readme",
+  "bugs": {
+    "url": "https://github.com/eteitaxiv/pi-extensions/issues"
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=22.6.0"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.ts"
+  },
+  "files": [
+    "index.ts",
+    "src/",
+    "examples/",
+    "CHANGELOG.md"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "pi": {
+    "extensions": [
+      "./index.ts"
+    ]
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-ai": "*",
+    "@earendil-works/pi-coding-agent": "*",
+    "typebox": "*"
+  }
+}

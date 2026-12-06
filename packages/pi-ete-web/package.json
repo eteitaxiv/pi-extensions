@@ -1,0 +1,18 @@
+{
+  "name": "pi-ete-web",
+  "version": "1.0.0",
+  "description": "Rendered web browsing through Kitesurf and researched, cited answers through a configurable Delphi deployment for Pi.",
+  "keywords": ["pi-package", "pi-extension", "web", "kitesurf", "browser", "cdp", "delphi", "research"],
+  "license": "MIT",
+  "author": "Muratcan Şimşek",
+  "repository": { "type": "git", "url": "git+https://github.com/eteitaxiv/pi-extensions.git", "directory": "packages/pi-ete-web" },
+  "homepage": "https://github.com/eteitaxiv/pi-extensions/tree/main/packages/pi-ete-web#readme",
+  "bugs": { "url": "https://github.com/eteitaxiv/pi-extensions/issues" },
+  "type": "module",
+  "engines": { "node": ">=22.6.0" },
+  "scripts": { "test": "node --test tests/unit.test.mjs", "test:live": "node tests/smoke-test.mjs" },
+  "files": ["index.ts", "CHANGELOG.md"],
+  "publishConfig": { "access": "public" },
+  "pi": { "extensions": ["./index.ts"] },
+  "peerDependencies": { "@earendil-works/pi-coding-agent": "*" }
+}

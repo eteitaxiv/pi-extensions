@@ -1,0 +1,21 @@
+{
+  "name": "pi-ete-knowledge",
+  "version": "1.0.0",
+  "description": "A curated hierarchical Markdown knowledge base for Pi with tree-first discovery, selective reads, safe edits, and a hard per-file word cap.",
+  "keywords": ["pi-package", "pi-extension", "knowledge", "knowledge-base", "markdown"],
+  "license": "MIT",
+  "author": "Muratcan Şimşek",
+  "repository": { "type": "git", "url": "git+https://github.com/eteitaxiv/pi-extensions.git", "directory": "packages/pi-ete-knowledge" },
+  "homepage": "https://github.com/eteitaxiv/pi-extensions/tree/main/packages/pi-ete-knowledge#readme",
+  "bugs": { "url": "https://github.com/eteitaxiv/pi-extensions/issues" },
+  "type": "module",
+  "engines": { "node": ">=22.6.0" },
+  "scripts": {
+    "test": "node tests/smoke.mjs && node --import ./tests/typebox-hook.mjs tests/prompt-inject.mjs",
+    "seed:example": "node tests/seed.mjs"
+  },
+  "files": ["index.ts", "src/", "CHANGELOG.md"],
+  "publishConfig": { "access": "public" },
+  "pi": { "extensions": ["./index.ts"] },
+  "peerDependencies": { "@earendil-works/pi-coding-agent": "*", "typebox": "*" }
+}

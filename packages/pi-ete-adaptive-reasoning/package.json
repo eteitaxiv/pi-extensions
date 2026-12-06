@@ -1,0 +1,48 @@
+{
+  "name": "pi-ete-adaptive-reasoning",
+  "version": "1.0.0",
+  "description": "Choose pi's reasoning level per user prompt with a configurable decision model, scope, target levels, protected manual levels, and API overrides.",
+  "keywords": [
+    "pi-package",
+    "pi-extension",
+    "reasoning",
+    "classifier",
+    "jev"
+  ],
+  "license": "MIT",
+  "author": "Muratcan Şimşek",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/eteitaxiv/pi-extensions.git",
+    "directory": "packages/pi-ete-adaptive-reasoning"
+  },
+  "homepage": "https://github.com/eteitaxiv/pi-extensions#readme",
+  "bugs": {
+    "url": "https://github.com/eteitaxiv/pi-extensions/issues"
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=22.6.0"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.ts"
+  },
+  "files": [
+    "index.ts",
+    "src/",
+    "CHANGELOG.md"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "pi": {
+    "extensions": [
+      "./index.ts"
+    ]
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-agent-core": "*",
+    "@earendil-works/pi-ai": "*",
+    "@earendil-works/pi-coding-agent": "*"
+  }
+}

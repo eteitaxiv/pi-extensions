@@ -1,0 +1,18 @@
+{
+  "name": "pi-ete-imagerouter",
+  "version": "1.0.0",
+  "description": "ImageRouter image generation and editing for Pi with model discovery, capability preflight checks, secure settings, and local image previews.",
+  "keywords": ["pi-package", "pi-extension", "imagerouter", "image-generation", "image-editing"],
+  "license": "MIT",
+  "author": "Muratcan Şimşek",
+  "repository": { "type": "git", "url": "git+https://github.com/eteitaxiv/pi-extensions.git", "directory": "packages/pi-ete-imagerouter" },
+  "homepage": "https://github.com/eteitaxiv/pi-extensions/tree/main/packages/pi-ete-imagerouter#readme",
+  "bugs": { "url": "https://github.com/eteitaxiv/pi-extensions/issues" },
+  "type": "module",
+  "engines": { "node": ">=22.6.0" },
+  "scripts": { "test": "node tests/e2e.mjs", "test:live": "node tests/e2e.mjs --live" },
+  "files": ["index.ts", "src/", "CHANGELOG.md"],
+  "publishConfig": { "access": "public" },
+  "pi": { "extensions": ["./index.ts"] },
+  "peerDependencies": { "@earendil-works/pi-ai": "*", "@earendil-works/pi-coding-agent": "*", "typebox": "*" }
+}

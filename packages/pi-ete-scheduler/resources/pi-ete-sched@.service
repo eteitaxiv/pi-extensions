@@ -1,0 +1,10 @@
+[Unit]
+Description=Pi scheduled agent (%i)
+Documentation=https://github.com/eteitaxiv/pi-extensions/tree/main/packages/pi-ete-scheduler
+
+[Service]
+Type=oneshot
+ExecStart=__RUNNER__ %i
+TimeoutStartSec=45min
+# Do not let journald rate limits truncate a headless agent's final response.
+LogRateLimitIntervalSec=0

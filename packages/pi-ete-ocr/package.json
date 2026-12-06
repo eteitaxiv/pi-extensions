@@ -1,0 +1,22 @@
+{
+  "name": "pi-ete-ocr",
+  "version": "1.0.0",
+  "description": "Document text extraction and OCR for Pi with local Apache Tika, Mistral OCR, and automatic quality-based routing.",
+  "keywords": ["pi-package", "pi-extension", "ocr", "tika", "mistral", "pdf", "document-extraction"],
+  "license": "MIT",
+  "author": "Muratcan Şimşek",
+  "repository": { "type": "git", "url": "git+https://github.com/eteitaxiv/pi-extensions.git", "directory": "packages/pi-ete-ocr" },
+  "homepage": "https://github.com/eteitaxiv/pi-extensions/tree/main/packages/pi-ete-ocr#readme",
+  "bugs": { "url": "https://github.com/eteitaxiv/pi-extensions/issues" },
+  "type": "module",
+  "engines": { "node": ">=22.6.0" },
+  "scripts": {
+    "test": "node --test tests/unit.mjs",
+    "test:live": "node tests/e2e.mjs",
+    "test:fixtures": "sh tests/make-fixtures.sh"
+  },
+  "files": ["index.ts", "src/", "skills/", "CHANGELOG.md"],
+  "publishConfig": { "access": "public" },
+  "pi": { "extensions": ["./index.ts"], "skills": ["./skills"] },
+  "peerDependencies": { "@earendil-works/pi-coding-agent": "*", "typebox": "*" }
+}

@@ -1,0 +1,18 @@
+{
+  "name": "pi-ete-mnemosyne",
+  "version": "1.0.0",
+  "description": "Local-first persistent AI memory for Pi through the Mnemosyne CLI with full-content recall, remember, forget, statistics, and consolidation tools.",
+  "keywords": ["pi-package", "pi-extension", "mnemosyne", "memory", "ai-memory", "local-first"],
+  "license": "MIT",
+  "author": "Muratcan Şimşek",
+  "repository": { "type": "git", "url": "git+https://github.com/eteitaxiv/pi-extensions.git", "directory": "packages/pi-ete-mnemosyne" },
+  "homepage": "https://github.com/eteitaxiv/pi-extensions/tree/main/packages/pi-ete-mnemosyne#readme",
+  "bugs": { "url": "https://github.com/eteitaxiv/pi-extensions/issues" },
+  "type": "module",
+  "engines": { "node": ">=22.6.0" },
+  "scripts": { "test": "node --test tests/*.test.mjs" },
+  "files": ["index.ts", "src/", "skills/", "CHANGELOG.md"],
+  "publishConfig": { "access": "public" },
+  "pi": { "extensions": ["./index.ts"], "skills": ["./skills"] },
+  "peerDependencies": { "@earendil-works/pi-coding-agent": "*", "typebox": "*" }
+}
