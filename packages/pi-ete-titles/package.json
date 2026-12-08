@@ -1,0 +1,48 @@
+{
+  "name": "pi-ete-titles",
+  "version": "1.0.0",
+  "description": "Session titles for Pi: /title generates or regenerates a session's title, /title-settings configures automatic titling and the (cheap) model used for it.",
+  "keywords": [
+    "pi-package",
+    "pi-extension",
+    "titles",
+    "sessions",
+    "chat"
+  ],
+  "license": "MIT",
+  "author": "Muratcan Şimşek",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/eteitaxiv/pi-extensions.git",
+    "directory": "packages/pi-ete-titles"
+  },
+  "homepage": "https://github.com/eteitaxiv/pi-extensions/tree/main/packages/pi-ete-titles#readme",
+  "bugs": {
+    "url": "https://github.com/eteitaxiv/pi-extensions/issues"
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=22.6.0"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.mjs"
+  },
+  "files": [
+    "index.ts",
+    "src/",
+    "CHANGELOG.md"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "pi": {
+    "extensions": [
+      "./index.ts"
+    ]
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-agent-core": "*",
+    "@earendil-works/pi-ai": "*",
+    "@earendil-works/pi-coding-agent": "*"
+  }
+}
