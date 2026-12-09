@@ -1,0 +1,48 @@
+{
+  "name": "pi-ete-todo",
+  "version": "1.0.0",
+  "description": "Task list for Pi: the todo tool and /todos command, with branch-safe replay and a live task widget above the composer.",
+  "keywords": [
+    "pi-package",
+    "pi-extension",
+    "todo",
+    "tasks",
+    "planning"
+  ],
+  "license": "MIT",
+  "author": "Muratcan Şimşek",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/eteitaxiv/pi-extensions.git",
+    "directory": "packages/pi-ete-todo"
+  },
+  "homepage": "https://github.com/eteitaxiv/pi-extensions/tree/main/packages/pi-ete-todo#readme",
+  "bugs": {
+    "url": "https://github.com/eteitaxiv/pi-extensions/issues"
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=22.6.0"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.mjs"
+  },
+  "files": [
+    "index.ts",
+    "src/",
+    "CHANGELOG.md"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "pi": {
+    "extensions": [
+      "./index.ts"
+    ]
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*",
+    "@earendil-works/pi-tui": "*",
+    "typebox": "*"
+  }
+}

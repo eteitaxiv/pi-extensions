@@ -19,6 +19,8 @@ All packages use the uniform **`pi-ete-`** namespace so their names remain consi
 | [`pi-ete-mnemosyne`](packages/pi-ete-mnemosyne) | Persistent local-first memory through the Mnemosyne CLI | `pi install npm:pi-ete-mnemosyne` |
 | [`pi-ete-imagerouter`](packages/pi-ete-imagerouter) | Image generation and editing with ImageRouter capability preflight checks | `pi install npm:pi-ete-imagerouter` |
 | [`pi-ete-variables`](packages/pi-ete-variables) | Static profile and optional clock variables for system-prompt templates | `pi install npm:pi-ete-variables` |
+| [`pi-ete-ask`](packages/pi-ete-ask) | Structured questions with a native one-panel questionnaire in Pi Lounge | `pi install npm:pi-ete-ask` |
+| [`pi-ete-todo`](packages/pi-ete-todo) | Task list with branch-safe replay and a live composer widget | `pi install npm:pi-ete-todo` |
 
 Packages are staged here before publication. An install command becomes valid only after that package's npm release. npm packages carrying the `pi-package` keyword are eligible for discovery in the [Pi package gallery](https://pi.dev/packages).
 
